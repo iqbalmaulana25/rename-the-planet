@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> Rename Mars 'The Landlord': red, dusty, charges rent in advance, and still hasn't fixed the heating after four billion years.
+> Rename Mars 'The Landlord': red, dusty, charges rent in advance, and after four billion years still hasn't fixed the heating.
